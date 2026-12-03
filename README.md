@@ -5,7 +5,7 @@
 **Author:** Kim Lizette Salinas Villanueva
 
 [![Zenodo DOI](https://img.shields.io/badge/Zenodo-DOI-blue)](https://doi.org/10.5281/zenodo.24601700)
-[![Live Showcase](https://img.shields.io/badge/GitHub%20Pages-Live%20Showcase-black)](YOUR_GITHUB_PAGES_URL_HERE)
+[![Live Showcase](https://img.shields.io/badge/GitHub%20Pages-Live%20Showcase-black)](https://kimlizette.github.io/team_builder/)
 [![Code](https://img.shields.io/badge/Source%20Code-Private%20(Available%20on%20Request)-lightgrey)](mailto:kimlizsalinas@gmail.com)
 
 ---
